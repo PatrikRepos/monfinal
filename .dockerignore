@@ -1,0 +1,35 @@
+# Dev environments
+.venv/
+**/node_modules/
+
+# Build outputs
+**/dist/
+**/__pycache__/
+**/*.pyc
+
+# Separate Docker contexts (each has its own build)
+api/
+frontend/
+
+# Training artifacts (not needed for serving)
+model/artifacts/
+model/train.py
+model/evaluate.py
+model/baseline.py
+
+# Data (model/weights/ is used instead)
+data/
+
+# Repo metadata / docs
+.git/
+.gitignore
+.vscode/
+README.md
+exploration.ipynb
+scripts/
+tests/
+task/
+
+# Misc
+*.png
+*.log

@@ -1,0 +1,147 @@
+exclude = [
+    # General
+    ".bzr",
+    ".direnv",
+    ".eggs",
+    ".git",
+    ".git-rewrite",
+    ".hg",
+    ".ipynb_checkpoints",
+    ".mypy_cache",
+    ".nox",
+    ".pants.d",
+    ".pyenv",
+    ".pytest_cache",
+    ".pytype",
+    ".ruff_cache",
+    "**/*.ipynb",
+    ".svn",
+    ".tox",
+    ".venv",
+    ".vscode",
+    "__pypackages__",
+    "_build",
+    "buck-out",
+    "build",
+    "dist",
+    "node_modules",
+    "site-packages",
+    "venv",
+    # Azure DSL
+    "./scripts",
+    "./misc",
+    "./main_template",
+    "./firewall_rules",
+    "./modules",
+    # AI Tools
+    "./claude",
+    ".caludeignore",
+]
+line-length = 120
+indent-width = 4
+target-version = "py311"
+
+[lint]
+select = [
+    "ALL", # include all the rules, including new ones
+]
+ignore = [
+    #### modules
+    "ANN", # flake8-annotations
+    "COM", # flake8-commas
+    "C90", # mccabe complexity
+    "DJ",  # django
+    "EXE", # flake8-executable
+    "T10", # debugger
+    "TID", # flake8-tidy-imports
+
+    #### specific rules
+    "ERA001", # ignore comment code
+    "T201", # ignore print statements
+    "D100", # ignore missing docs
+    "G004", # ignore logging format string should not use f-string
+    "RUF012", # ignore mutable class attributes should be annotated with typing.ClassVar
+    "D101", # ignore undocumented public class
+    "D102", # ignore undocumented public method
+    "D103", # ignore undocumented public function definitions.
+    "D104", # ignore undocumented public package definitions.
+    "D105", # ignore undocumented magic method
+    "D203", # ignore docstrings on class definitions that are not preceded by a blank line
+    "D107", # ignore public __init__ method definitions that are missing docstrings.
+    "D205", # ignore missing blank line after summary
+    "D212", # ignore docstring summary lines that are not positioned on the first physical line of the docstring.
+    "D400", # ignore docstrings in which the first line does not end in a period.
+    "D401", # ignore docstring first lines that are not in an imperative mood.
+    "D415", # ignore docstrings in which the first line does not end in a punctuation mark, such as a period, question mark, or exclamation point.
+    "D417", # ignore undocumented param
+    "E501", # ignore line too long
+    "TRY003", # ignore external messages in exceptions are too verbose
+    "TRY300", # ignore try-consider-else (style preference)
+    "TRY301", # ignore raise-within-try (style preference)
+    "TD002", # ignore TODO comment includes an author
+    "TD003", # ignore that a TODO comment is associated with a link to a relevant issue or ticket.
+    "FIX002", # ignore too verbose descriptions of todos
+    "PLR0911", # ignore too many return statements
+    "PLR0912", # ignore too many branches
+    "PLR0913", # ignore too many arguments
+    "PLR0915", # ignore too many statements
+    "PLR2004", # ignore magic value comparison (too many occurrences)
+    "PT011", # ignore pytest-raises-too-broad
+    "S101", # ignore assert (covered by per-file ignores for tests)
+    "SLF001", # ignore private member access (acceptable for internal testing and tight coupling)
+    "PLC0415", # ignore imports outside top-level (lazy imports for optional deps)
+    "PGH003", # ignore blanket type ignore (legacy code cleanup)
+    "FBT001", # ignore boolean positional argument (API design decision)
+    "FBT002", # ignore boolean default positional argument (API design decision)
+    "ARG001", # ignore unused function argument (interfaces, callbacks)
+    "ARG002", # ignore unused method argument (interfaces, overrides)
+    "ARG003", # ignore unused class method argument
+    "ARG005", # ignore unused lambda argument
+    "DTZ003", # ignore datetime.utcnow (intentional UTC usage)
+    "DTZ005", # ignore datetime.now without tz (intentional local time)
+    "DTZ901", # ignore datetime min/max
+    "INP001", # ignore implicit namespace package
+    "E402", # ignore module import not at top (conditional imports)
+    "TRY004", # ignore type check without type error
+    "S106", # ignore hardcoded password in func arg (false positives on param names)
+    "S110", # ignore try-except-pass (intentional error suppression)
+    "S112", # ignore try-except-continue (intentional error suppression)
+    "S105", # ignore hardcoded password string (false positives)
+    "S104", # ignore hardcoded bind all interfaces (0.0.0.0 in dev)
+    "S108", # ignore hardcoded temp file
+    "S311", # ignore suspicious non-cryptographic random (not crypto usage)
+    "S324", # ignore hashlib insecure hash (not for security)
+    "S607", # ignore start process with partial path
+    "PTH123", # ignore builtin open (pathlib not always better)
+    "A001", # ignore builtin variable shadowing (id, type commonly used)
+    "A002", # ignore builtin argument shadowing
+    "B007", # ignore unused loop control variable
+    "B017", # ignore assert raises exception
+    "B027", # ignore empty method without abstract decorator
+    "E741", # ignore ambiguous variable name (l, O, I acceptable in context)
+    "N806", # ignore non-lowercase variable in function
+    "G101", # ignore logging extra attr clash
+    "PT012", # ignore pytest raises with multiple statements
+    "PERF401", # ignore manual list comprehension (readability)
+    "PERF403", # ignore manual dict comprehension (readability)
+    "PLW0603", # ignore global statement
+    "PLW2901", # ignore redefined loop name
+    "RUF059", # ignore unused unpacked variable
+    "SIM102", # ignore collapsible if (readability)
+    "SIM108", # ignore if-else-block instead of if-exp (readability)
+    "SIM112", # ignore uncapitalized environment variables
+    "SIM117", # ignore multiple with statements
+    "SLOT000", # ignore no slots in str subclass
+    "ASYNC109", # ignore async function with timeout
+    "ASYNC230", # ignore blocking open call in async function
+]
+fixable = ["ALL"]
+unfixable = []
+
+[lint.per-file-ignores]
+"tests/**/*.py" = [
+    "S101",    # assert is fine in tests
+    "SLF001",  # private member access is fine in tests
+    "ARG001",  # unused function argument (fixtures)
+    "ARG002",  # unused method argument
+]

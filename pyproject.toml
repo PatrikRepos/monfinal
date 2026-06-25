@@ -1,0 +1,68 @@
+[project]
+name = "banking77-model"
+version = "0.1.0"
+description = "Fine-tuned transformer model harness for BANKING77"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    # Core — shared by training and serving
+    "torch>=2.6,<3",
+    "transformers==4.46.3",
+    "scikit-learn==1.5.2",
+    "pandas==2.2.3",
+    "numpy==2.1.3",
+    "accelerate==1.1.1",
+    "setuptools<81",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cu128", marker = "sys_platform == 'win32'" },
+    { index = "pytorch-cpu", marker = "sys_platform == 'linux'" },
+]
+
+[dependency-groups]
+# uv sync --group train  — local training extras (not installed in Docker)
+train = [
+    "tensorboard==2.18.0",
+    "ipykernel==6.29.5",
+    "matplotlib>=3.9",
+]
+# uv sync --group serve  — HTTP server stack (the only group installed in Docker)
+serve = [
+    "fastapi>=0.115,<1",
+    "uvicorn>=0.30",
+]
+# uv sync (default)      — dev pulls in both groups
+dev = [
+    { include-group = "train" },
+    { include-group = "serve" },
+    "pytest>=8",
+    "pytest-cov>=6",
+    "httpx>=0.27",
+    "ruff>=0.9",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["model", "tests"]
+addopts = "--cov --cov-report=term-missing --cov-fail-under=80"
+norecursedirs = [".venv", "node_modules", "artifacts", "data", "scripts", "task", ".git", ".pytest_cache", "__pycache__"]
+
+[tool.coverage.run]
+source_pkgs = ["config", "data", "train", "evaluate", "predict", "serve", "baseline"]
+omit = ["*/tests/*"]
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "if __name__ == .__main__.:",
+]

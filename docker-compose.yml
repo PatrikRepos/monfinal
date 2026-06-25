@@ -1,0 +1,29 @@
+services:
+  model:
+    build:
+      context: .
+      dockerfile: model/Dockerfile
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  api:
+    build:
+      context: api
+    ports:
+      - "3000:3000"
+    environment:
+      MODEL_URL: http://model:8000
+    depends_on:
+      model:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - api
+    restart: unless-stopped

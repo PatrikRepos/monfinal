@@ -1,0 +1,76 @@
+## **Objective**
+
+Build a small application that classifies customer banking requests using the public **BANKING77** dataset.
+
+Example input:
+
+> I made a transfer, but the recipient has not received it.
+> 
+
+The application should return:
+
+- Predicted intent
+- Confidence score
+- Several similar examples from the dataset
+
+You may use all 77 intents or a documented subset of at least 10.
+
+## **Requirements**
+
+### **AI/ML**
+
+- Build a working text-classification solution.
+- Use traditional ML, embeddings, a pretrained model, or another suitable approach.
+- Include a simple baseline or comparison.
+- Evaluate the result using suitable metrics, such as accuracy and F1 score.
+- Briefly analyze a few incorrect or ambiguous predictions.
+
+We do not expect you to train a large language model.
+
+### **Application**
+
+Create:
+
+- A simple web interface for entering and analyzing text
+- An HTTP API with structured JSON responses
+- Input validation and basic error handling
+- A health-check endpoint
+
+Preferred technologies:
+
+- **UI:** React with Rolldown
+- **API:** Node.js with Fastify
+- **Model Harness:** Python 3
+- **Runtime:** Docker and Docker Compose
+
+The complete system should ideally start with:
+
+```bash
+docker compose up --build
+```
+
+You may use another technology if you want.
+
+## **Documentation**
+
+Include a concise README containing:
+
+- Setup and run instructions
+- Architecture and model choices
+- Dataset subset and preprocessing, if applicable
+- Evaluation results and known limitations
+- What you would improve with more time
+
+## **AI-Assisted Development**
+
+You may use AI coding assistants or autonomous coding agents.
+
+We prefer critical decisions and components - especially data preparation, model selection, evaluation, architecture, and core logic - to be created manually or through an actively supervised AI-assisted process.
+
+Document which AI tools you used, how you used them, and how you verified their output. During the interview, you should be able to explain and modify any part of your solution.
+
+## **Submission and Time**
+
+Submit the source code in a Git repository (public GitHub repository is preferred) with everything required to run the application.
+
+Please **spend no more than 8 hours** on this assignment. We do not expect a production-ready or visually polished solution. Prioritize a working end-to-end implementation, sound technical decisions, and your ability to explain the result. If you reach the time limit, document what remains and how you would continue.

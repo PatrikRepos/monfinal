@@ -1,0 +1,14 @@
+{
+  "name": "banking77-api",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Fastify API gateway for the BANKING77 intent classifier",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "fastify": "^5.2.0"
+  }
+}

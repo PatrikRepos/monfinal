@@ -1,0 +1,1666 @@
+[
+  {
+    "text": "please verify my identity",
+    "category": "verify_my_identity"
+  },
+  {
+    "text": "I want to confirm who I am",
+    "category": "verify_my_identity"
+  },
+  {
+    "text": "how do I complete identity verification?",
+    "category": "verify_my_identity"
+  },
+  {
+    "text": "verify me so I can use my account",
+    "category": "verify_my_identity"
+  },
+  {
+    "text": "why do you need to verify my identity?",
+    "category": "why_verify_identity"
+  },
+  {
+    "text": "what is the reason for the ID check?",
+    "category": "why_verify_identity"
+  },
+  {
+    "text": "why is identity verification required?",
+    "category": "why_verify_identity"
+  },
+  {
+    "text": "for what reason do I have to verify myself?",
+    "category": "why_verify_identity"
+  },
+  {
+    "text": "what is the spending limit on a disposable card?",
+    "category": "disposable_card_limits"
+  },
+  {
+    "text": "how much can I spend with a disposable virtual card?",
+    "category": "disposable_card_limits"
+  },
+  {
+    "text": "is there a maximum amount on disposable cards?",
+    "category": "disposable_card_limits"
+  },
+  {
+    "text": "how do I get a disposable virtual card?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "where can I create a disposable card?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "I want to obtain a disposable virtual card",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "my contactless payment isn't working",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "tapping my card does nothing at the terminal",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "contactless stopped working on my card",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "why won't my card tap to pay?",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "the contactless reader won't accept my card",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "I can't pay by tapping anymore",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "contactless payments keep getting declined",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "my card's contactless feature suddenly stopped",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "tap to pay isn't responding",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "contactless won't go through at the shop",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "my virtual card isn't working",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "the virtual card keeps getting declined",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "I can't use my virtual card online",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my virtual card stopped working today",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "payments with my virtual card fail",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "why is my virtual card not accepted?",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "the virtual card won't process payments",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my virtual card details aren't working",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "online stores reject my virtual card",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "virtual card not functioning for purchases",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "is my card accepted abroad?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "do shops accept this card everywhere?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "will my card work in other countries?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "is this card widely accepted?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "can I use my card at any store?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "are there places that won't take my card?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "is my card accepted online everywhere?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "does this card work internationally?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "which merchants accept my card?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "can I pay with my card in Europe?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "the ATM swallowed my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the machine kept my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "an ATM ate my card, what do I do?",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the cash machine retained my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "my card got stuck in the ATM",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the ATM didn't return my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the machine took my card and didn't give it back",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "my card was captured by the ATM",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the ATM held onto my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "cash machine swallowed my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "I lost my card",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "my card has been stolen",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "someone stole my card",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "I can't find my card anywhere",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "my wallet with my card was stolen",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "I misplaced my card and can't find it",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "my card was taken from me",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "I need to report my card as lost",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "my card got stolen yesterday",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "I think my card was stolen",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "I think my card has been compromised",
+    "category": "compromised_card"
+  },
+  {
+    "text": "someone may have my card details",
+    "category": "compromised_card"
+  },
+  {
+    "text": "my card information might be stolen",
+    "category": "compromised_card"
+  },
+  {
+    "text": "there are charges I didn't make, is my card compromised?",
+    "category": "compromised_card"
+  },
+  {
+    "text": "I believe my card data was hacked",
+    "category": "compromised_card"
+  },
+  {
+    "text": "my card details were exposed",
+    "category": "compromised_card"
+  },
+  {
+    "text": "I'm worried my card is compromised",
+    "category": "compromised_card"
+  },
+  {
+    "text": "someone is using my card without permission",
+    "category": "compromised_card"
+  },
+  {
+    "text": "my card seems to be compromised",
+    "category": "compromised_card"
+  },
+  {
+    "text": "fraud on my card, has it been compromised?",
+    "category": "compromised_card"
+  },
+  {
+    "text": "can I withdraw cash from any ATM?",
+    "category": "atm_support"
+  },
+  {
+    "text": "which ATMs can I use?",
+    "category": "atm_support"
+  },
+  {
+    "text": "do you support ATM withdrawals?",
+    "category": "atm_support"
+  },
+  {
+    "text": "where can I find a supported ATM?",
+    "category": "atm_support"
+  },
+  {
+    "text": "can I use my card at any cash machine?",
+    "category": "atm_support"
+  },
+  {
+    "text": "are ATM withdrawals allowed with this card?",
+    "category": "atm_support"
+  },
+  {
+    "text": "is there an ATM near me I can use?",
+    "category": "atm_support"
+  },
+  {
+    "text": "can I take out money at an ATM abroad?",
+    "category": "atm_support"
+  },
+  {
+    "text": "do you work with all ATMs?",
+    "category": "atm_support"
+  },
+  {
+    "text": "how do I use an ATM with my card?",
+    "category": "atm_support"
+  },
+  {
+    "text": "how do I receive money into my account?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "can someone send money to my account?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "how can people pay money to me?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "what details do I share to receive a transfer?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "how do I get paid into this account?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "can I receive money from abroad?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "how do others send funds to me?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "what do I give someone to receive money?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "how do I accept an incoming transfer?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "can I receive a payment from a friend?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "how do I generate a single-use card?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "can I make a disposable card?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how to set up a disposable virtual card?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "set me up with a disposable card",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "I'd like to create a throwaway virtual card",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how can I get a one-time use card?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "where do I find the disposable card option?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "create a disposable card for me please",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "I need a temporary virtual card",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how do I open a disposable virtual card?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "what is the limit for topping up?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "how much can I top up at once?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "is there a maximum top-up amount?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "what are the top-up limits?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "can I increase my top-up limit?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "how much can I add to my account per day?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "is there a cap on top-ups?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "what's the most I can top up?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "are there daily top-up limits?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "how much top-up is allowed monthly?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "my contactless payment stopped working",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "my contactless payment keeps failing",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "my contactless payment won't go through",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "my contactless payment is not responding",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "my contactless payment keeps getting declined",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "my contactless payment doesn't work anymore",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "my contactless payment suddenly stopped",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "tap to pay isn't working",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "tap to pay stopped working",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "tap to pay keeps failing",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "tap to pay won't go through",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "tap to pay is not responding",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "tap to pay keeps getting declined",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "tap to pay doesn't work anymore",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "tap to pay suddenly stopped",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "my card's contactless isn't working",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "my card's contactless stopped working",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "my card's contactless keeps failing",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "my card's contactless won't go through",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "my card's contactless is not responding",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "my card's contactless keeps getting declined",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "my card's contactless doesn't work anymore",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "my card's contactless suddenly stopped",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "contactless payments isn't working",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "contactless payments stopped working",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "contactless payments keeps failing",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "contactless payments won't go through",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "contactless payments is not responding",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "contactless payments keeps getting declined",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "contactless payments doesn't work anymore",
+    "category": "contactless_not_working"
+  },
+  {
+    "text": "my virtual card keeps getting declined",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my virtual card stopped working",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my virtual card won't process payments",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my virtual card is being rejected online",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my virtual card doesn't work for purchases",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my virtual card keeps failing",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my virtual card won't let me pay",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "the virtual card isn't working",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "the virtual card stopped working",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "the virtual card is being rejected online",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "the virtual card doesn't work for purchases",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "the virtual card keeps failing",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "the virtual card won't let me pay",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my new virtual card isn't working",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my new virtual card keeps getting declined",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my new virtual card stopped working",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my new virtual card won't process payments",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my new virtual card is being rejected online",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my new virtual card doesn't work for purchases",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my new virtual card keeps failing",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my new virtual card won't let me pay",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my online virtual card isn't working",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my online virtual card keeps getting declined",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my online virtual card stopped working",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my online virtual card won't process payments",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my online virtual card is being rejected online",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my online virtual card doesn't work for purchases",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my online virtual card keeps failing",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "my online virtual card won't let me pay",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "the virtual card I created isn't working",
+    "category": "virtual_card_not_working"
+  },
+  {
+    "text": "is my card accepted in other countries?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "is my card accepted internationally?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "is my card accepted everywhere?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "is my card accepted at any store?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "is my card accepted in shops abroad?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "is my card accepted in the US?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "is my card accepted across Europe?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "is my card accepted at most merchants?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "can I use my card abroad?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "can I use my card in other countries?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "can I use my card internationally?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "can I use my card everywhere?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "can I use my card online everywhere?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "can I use my card in shops abroad?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "can I use my card in the US?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "can I use my card across Europe?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "can I use my card at most merchants?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "will my card work abroad?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "will my card work internationally?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "will my card work everywhere?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "will my card work at any store?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "will my card work online everywhere?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "will my card work in shops abroad?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "will my card work in the US?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "will my card work across Europe?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "will my card work at most merchants?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "does my card work abroad?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "does my card work in other countries?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "does my card work internationally?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "does my card work everywhere?",
+    "category": "card_acceptance"
+  },
+  {
+    "text": "the ATM kept my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the ATM ate my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the ATM retained my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the ATM took my card and didn't give it back",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the ATM captured my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the cash machine swallowed my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the cash machine kept my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the cash machine ate my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the cash machine didn't return my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the cash machine took my card and didn't give it back",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the cash machine captured my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the cash machine held onto my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the machine swallowed my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the machine ate my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the machine retained my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the machine didn't return my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the machine captured my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the machine held onto my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the cash point swallowed my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the cash point kept my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the cash point ate my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the cash point retained my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the cash point didn't return my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the cash point took my card and didn't give it back",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the cash point captured my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the cash point held onto my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "I lost my card, please help",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "I lost my card and I'm worried",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "my card is lost",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "my card is lost, please help",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "my card is lost and I'm worried",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "I can't find my card",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "I can't find my card, please help",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "I can't find my card and I'm worried",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "my card has been stolen, please help",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "my card has been stolen and I'm worried",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "someone stole my card, please help",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "someone stole my card and I'm worried",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "my card was stolen",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "my card was stolen, please help",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "my card was stolen and I'm worried",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "I misplaced my card",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "I misplaced my card, please help",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "I misplaced my card and I'm worried",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "my card went missing",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "my card went missing, please help",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "my card went missing and I'm worried",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "my wallet with my card was stolen, please help",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "my wallet with my card was stolen and I'm worried",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "I need to report my card lost or stolen",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "I need to report my card lost or stolen, please help",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "I need to report my card lost or stolen and I'm worried",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "I think my card has been compromised, can you help?",
+    "category": "compromised_card"
+  },
+  {
+    "text": "I think my card has been compromised - please check",
+    "category": "compromised_card"
+  },
+  {
+    "text": "my card may have been compromised",
+    "category": "compromised_card"
+  },
+  {
+    "text": "my card may have been compromised, can you help?",
+    "category": "compromised_card"
+  },
+  {
+    "text": "my card may have been compromised - please check",
+    "category": "compromised_card"
+  },
+  {
+    "text": "someone has access to my card",
+    "category": "compromised_card"
+  },
+  {
+    "text": "someone has access to my card, can you help?",
+    "category": "compromised_card"
+  },
+  {
+    "text": "someone has access to my card - please check",
+    "category": "compromised_card"
+  },
+  {
+    "text": "my card details were stolen",
+    "category": "compromised_card"
+  },
+  {
+    "text": "my card details were stolen, can you help?",
+    "category": "compromised_card"
+  },
+  {
+    "text": "my card details were stolen - please check",
+    "category": "compromised_card"
+  },
+  {
+    "text": "my card information has been hacked",
+    "category": "compromised_card"
+  },
+  {
+    "text": "my card information has been hacked, can you help?",
+    "category": "compromised_card"
+  },
+  {
+    "text": "my card information has been hacked - please check",
+    "category": "compromised_card"
+  },
+  {
+    "text": "there are payments I didn't authorize",
+    "category": "compromised_card"
+  },
+  {
+    "text": "there are payments I didn't authorize, can you help?",
+    "category": "compromised_card"
+  },
+  {
+    "text": "there are payments I didn't authorize - please check",
+    "category": "compromised_card"
+  },
+  {
+    "text": "my card has unauthorized charges",
+    "category": "compromised_card"
+  },
+  {
+    "text": "my card has unauthorized charges, can you help?",
+    "category": "compromised_card"
+  },
+  {
+    "text": "my card has unauthorized charges - please check",
+    "category": "compromised_card"
+  },
+  {
+    "text": "someone is using my card",
+    "category": "compromised_card"
+  },
+  {
+    "text": "someone is using my card, can you help?",
+    "category": "compromised_card"
+  },
+  {
+    "text": "someone is using my card - please check",
+    "category": "compromised_card"
+  },
+  {
+    "text": "my card data may be leaked",
+    "category": "compromised_card"
+  },
+  {
+    "text": "my card data may be leaked, can you help?",
+    "category": "compromised_card"
+  },
+  {
+    "text": "my card data may be leaked - please check",
+    "category": "compromised_card"
+  },
+  {
+    "text": "I suspect fraud on my card",
+    "category": "compromised_card"
+  },
+  {
+    "text": "I suspect fraud on my card, can you help?",
+    "category": "compromised_card"
+  },
+  {
+    "text": "I suspect fraud on my card - please check",
+    "category": "compromised_card"
+  },
+  {
+    "text": "my card seems compromised",
+    "category": "compromised_card"
+  },
+  {
+    "text": "can I withdraw cash from any ATM with my card?",
+    "category": "atm_support"
+  },
+  {
+    "text": "can I withdraw cash from any ATM for free?",
+    "category": "atm_support"
+  },
+  {
+    "text": "which ATMs can I use with my card?",
+    "category": "atm_support"
+  },
+  {
+    "text": "which ATMs can I use for free?",
+    "category": "atm_support"
+  },
+  {
+    "text": "do you support ATM withdrawals with my card?",
+    "category": "atm_support"
+  },
+  {
+    "text": "do you support ATM withdrawals for free?",
+    "category": "atm_support"
+  },
+  {
+    "text": "can I use my card at any cash machine with my card?",
+    "category": "atm_support"
+  },
+  {
+    "text": "can I use my card at any cash machine for free?",
+    "category": "atm_support"
+  },
+  {
+    "text": "are ATM withdrawals allowed?",
+    "category": "atm_support"
+  },
+  {
+    "text": "are ATM withdrawals allowed with my card?",
+    "category": "atm_support"
+  },
+  {
+    "text": "are ATM withdrawals allowed for free?",
+    "category": "atm_support"
+  },
+  {
+    "text": "can I take out money at an ATM abroad with my card?",
+    "category": "atm_support"
+  },
+  {
+    "text": "can I take out money at an ATM abroad for free?",
+    "category": "atm_support"
+  },
+  {
+    "text": "do you work with all ATMs with my card?",
+    "category": "atm_support"
+  },
+  {
+    "text": "do you work with all ATMs for free?",
+    "category": "atm_support"
+  },
+  {
+    "text": "is there a fee to use ATMs?",
+    "category": "atm_support"
+  },
+  {
+    "text": "is there a fee to use ATMs with my card?",
+    "category": "atm_support"
+  },
+  {
+    "text": "is there a fee to use ATMs for free?",
+    "category": "atm_support"
+  },
+  {
+    "text": "can I use any ATM with this card?",
+    "category": "atm_support"
+  },
+  {
+    "text": "can I use any ATM with this card with my card?",
+    "category": "atm_support"
+  },
+  {
+    "text": "can I use any ATM with this card for free?",
+    "category": "atm_support"
+  },
+  {
+    "text": "where can I find a supported ATM with my card?",
+    "category": "atm_support"
+  },
+  {
+    "text": "where can I find a supported ATM for free?",
+    "category": "atm_support"
+  },
+  {
+    "text": "how do I receive money into my account easily?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "how do I receive money into my account safely?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "can someone send money to my account easily?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "can someone send money to my account safely?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "how can people pay me?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "how can people pay me easily?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "how can people pay me safely?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "what details do I share to receive a transfer easily?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "what details do I share to receive a transfer safely?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "how do I get paid into this account easily?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "how do I get paid into this account safely?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "can I receive money from abroad easily?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "can I receive money from abroad safely?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "how do others send funds to me easily?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "how do others send funds to me safely?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "what do I give someone to receive money easily?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "what do I give someone to receive money safely?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "how do I accept an incoming transfer easily?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "how do I accept an incoming transfer safely?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "can I receive a payment from a friend easily?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "can I receive a payment from a friend safely?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "how do I get a disposable virtual card online?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how do I get a disposable virtual card for one purchase?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "can I create a disposable card?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "can I create a disposable card online?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "can I create a disposable card for one purchase?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how do I generate a single-use card online?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how do I generate a single-use card for one purchase?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "where is the disposable card option?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "where is the disposable card option online?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "where is the disposable card option for one purchase?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how to set up a disposable card?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how to set up a disposable card online?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how to set up a disposable card for one purchase?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "can I make a throwaway card?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "can I make a throwaway card online?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "can I make a throwaway card for one purchase?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how do I open a disposable virtual card online?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how do I open a disposable virtual card for one purchase?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how do I order a disposable card?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how do I order a disposable card online?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how do I order a disposable card for one purchase?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how do I request a disposable virtual card?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how do I request a disposable virtual card online?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how do I request a disposable virtual card for one purchase?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how do I make a one-time use card?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how do I make a one-time use card online?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how do I make a one-time use card for one purchase?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how do I activate a disposable card?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how do I activate a disposable card online?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "how do I activate a disposable card for one purchase?",
+    "category": "get_disposable_virtual_card"
+  },
+  {
+    "text": "what is the limit for topping up on my account?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "what is the limit for topping up with a card?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "how much can I top up at once on my account?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "how much can I top up at once with a card?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "is there a maximum top-up amount on my account?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "is there a maximum top-up amount with a card?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "what are the top-up limits on my account?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "what are the top-up limits with a card?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "can I increase my top-up limit on my account?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "can I increase my top-up limit with a card?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "how much can I add per day?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "how much can I add per day on my account?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "how much can I add per day with a card?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "is there a cap on top-ups on my account?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "is there a cap on top-ups with a card?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "what's the most I can top up on my account?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "what's the most I can top up with a card?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "are there daily top-up limits on my account?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "are there daily top-up limits with a card?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "how much top-up is allowed monthly on my account?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "how much top-up is allowed monthly with a card?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "the bank machine swallowed my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "an ATM abroad kept my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the cash machine wouldn't give my card back",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "my card is trapped in the ATM",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "the ATM rejected and kept my card",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "a cash machine ate my card on holiday",
+    "category": "card_swallowed"
+  },
+  {
+    "text": "can I use ATMs from other banks?",
+    "category": "atm_support"
+  },
+  {
+    "text": "do all ATMs accept my card?",
+    "category": "atm_support"
+  },
+  {
+    "text": "are there ATM withdrawal fees abroad?",
+    "category": "atm_support"
+  },
+  {
+    "text": "which cash machines support my card?",
+    "category": "atm_support"
+  },
+  {
+    "text": "can I get cash from any ATM worldwide?",
+    "category": "atm_support"
+  },
+  {
+    "text": "do you charge for ATM use abroad?",
+    "category": "atm_support"
+  },
+  {
+    "text": "can I use airport ATMs with my card?",
+    "category": "atm_support"
+  },
+  {
+    "text": "how can a friend transfer money to me?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "what's my account number for receiving money?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "how do I share my details to get paid?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "can my employer pay into this account?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "how do I receive an international transfer?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "what do I need to receive a payment?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "can people deposit money to my account?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "how do I get money sent to me from abroad?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "can I be paid by bank transfer here?",
+    "category": "receiving_money"
+  },
+  {
+    "text": "how much money can I load onto my account?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "what is the maximum I can add at once?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "is there a weekly top-up limit?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "how much can I top up in a single day?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "what is the top-up ceiling?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "can I raise the limit on top-ups?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "is there a monthly cap on adding money?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "how much can I deposit by top-up?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "what limits apply to topping up by card?",
+    "category": "top_up_limits"
+  },
+  {
+    "text": "my card disappeared from my wallet",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "I believe my card was pickpocketed",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "my card was lost while travelling",
+    "category": "lost_or_stolen_card"
+  },
+  {
+    "text": "I can no longer locate my card",
+    "category": "lost_or_stolen_card"
+  }
+]
